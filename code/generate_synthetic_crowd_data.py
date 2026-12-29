@@ -4,9 +4,7 @@ import numpy as np
 
 print("Loading CrowdWise candidate bus schedule...")
 
-# --------------------------------------------------
 # 1. LOAD THE REAL GTFS SCHEDULE
-# --------------------------------------------------
 
 input_path = "data/processed/candidate_bus_schedule.csv"
 
@@ -17,17 +15,13 @@ if df.empty:
 
 print("Candidate trips loaded:", len(df))
 
-# --------------------------------------------------
 # 2. SIMULATION SETTINGS
-# --------------------------------------------------
 
 BUS_CAPACITY = 50  # Illustrative assumption, not verified MTC data
 
 rng = np.random.default_rng(42)
 
-# --------------------------------------------------
 # 3. IDENTIFY PEAK AND NON-PEAK HOURS
-# --------------------------------------------------
 
 def get_time_period(total_minutes):
 
@@ -46,9 +40,7 @@ def get_time_period(total_minutes):
 
 df["time_period"] = df["departure_minutes"].apply(get_time_period)
 
-# --------------------------------------------------
 # 4. GENERATE SIMULATED BUS OCCUPANCY
-# --------------------------------------------------
 
 simulated_occupancy = []
 
@@ -89,9 +81,7 @@ for _, row in df.iterrows():
 
 df["simulated_occupancy_before"] = simulated_occupancy
 
-# --------------------------------------------------
 # 5. GENERATE SIMULATED PASSENGER DEMAND
-# --------------------------------------------------
 
 demand_values = []
 
@@ -109,9 +99,7 @@ for period in df["time_period"]:
 
 df["simulated_passenger_demand"] = demand_values
 
-# --------------------------------------------------
 # 6. CALCULATE AVAILABLE CAPACITY AND BOARDING
-# --------------------------------------------------
 
 df["simulated_available_capacity"] = (
     BUS_CAPACITY - df["simulated_occupancy_before"]
@@ -133,9 +121,7 @@ df["simulated_boarding_probability"] = (
     / df["simulated_passenger_demand"]
 )
 
-# --------------------------------------------------
 # 7. CLASSIFY CROWD LEVEL
-# --------------------------------------------------
 
 def classify_crowd(occupancy):
 
@@ -158,17 +144,13 @@ df["simulated_crowd_level"] = (
     df["simulated_occupancy_after"].apply(classify_crowd)
 )
 
-# --------------------------------------------------
 # 8. SAVE THE SIMULATED DATASET
-# --------------------------------------------------
 
 output_path = "data/processed/synthetic_crowd_data.csv"
 
 df.to_csv(output_path, index=False)
 
-# --------------------------------------------------
 # 9. DISPLAY RESULTS
-# --------------------------------------------------
 
 print("\n" + "=" * 65)
 print("CROWDWISE - SYNTHETIC CROWD DATA")
