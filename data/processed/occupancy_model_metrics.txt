@@ -1,0 +1,4 @@
+CrowdWise Occupancy Prediction Model
+MAE: 0.8114
+RMSE: 1.3001
+R2 Score: 0.9860
