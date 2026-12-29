@@ -2,10 +2,6 @@
 import pandas as pd
 from datetime import datetime
 
-# ============================================================
-# STEP 1: CONFIGURATION
-# ============================================================
-
 print("Loading Chennai MTC schedule...")
 
 service_date = "20261228"
@@ -20,10 +16,6 @@ routes = ["24072", "23919"]
 origin = "Tambaram West Bus Stand"
 destination = "Kilambakkam Bus Terminus"
 
-
-# ============================================================
-# STEP 2: LOAD GTFS SCHEDULE
-# ============================================================
 
 df = pd.read_csv(
     "data/processed/mtc_stop_schedule.csv",
@@ -48,10 +40,7 @@ df["service_id"] = df["service_id"].str.strip()
 
 print("GTFS schedule loaded successfully!")
 
-
-# ============================================================
 # STEP 3: LOAD SERVICE CALENDAR
-# ============================================================
 
 calendar = pd.read_csv(
     "data/raw/mtc_gtfs/calendar.txt",
@@ -68,10 +57,7 @@ calendar["end_date"] = (
     calendar["end_date"].astype(str).str.zfill(8)
 )
 
-
-# ============================================================
 # STEP 4: IDENTIFY ACTIVE SERVICES
-# ============================================================
 
 active_services = calendar[
     (calendar[day_name] == 1) &
@@ -85,10 +71,7 @@ print("Active service IDs:", active_services)
 if not active_services:
     raise ValueError("No active services found!")
 
-
-# ============================================================
 # STEP 5: FILTER CANDIDATE ROUTES
-# ============================================================
 
 df = df[
     (df["route_id"].isin(routes)) &
@@ -97,10 +80,7 @@ df = df[
 
 print("Candidate route records loaded:", len(df))
 
-
-# ============================================================
 # STEP 6: EXTRACT ORIGIN AND DESTINATION
-# ============================================================
 
 origin_data = df[
     df["stop_name"] == origin
@@ -120,10 +100,7 @@ destination_data = df[
 print("Origin records:", len(origin_data))
 print("Destination records:", len(destination_data))
 
-
-# ============================================================
 # STEP 7: MATCH BOTH STOPS IN THE SAME TRIP
-# ============================================================
 
 schedule = pd.merge(
     origin_data,
@@ -142,10 +119,7 @@ if schedule.empty:
         "No trips found between the selected stops."
     )
 
-
-# ============================================================
 # STEP 8: CONVERT TIME INTO MINUTES
-# ============================================================
 
 def time_to_minutes(time_string):
 
@@ -154,14 +128,6 @@ def time_to_minutes(time_string):
     )
 
     return hours * 60 + minutes + seconds / 60
-
-
-# IMPORTANT:
-# departure_time has no suffix because it appears
-# only in the origin dataset.
-#
-# arrival_time has two versions because it appears
-# in both origin and destination datasets.
 
 schedule["departure_minutes"] = (
     schedule["departure_time"].apply(time_to_minutes)
@@ -173,20 +139,14 @@ schedule["arrival_minutes"] = (
     )
 )
 
-
-# ============================================================
 # STEP 9: CALCULATE JOURNEY DURATION
-# ============================================================
 
 schedule["journey_duration_minutes"] = (
     schedule["arrival_minutes"] -
     schedule["departure_minutes"]
 )
 
-
-# ============================================================
 # STEP 10: SELECT FINAL COLUMNS
-# ============================================================
 
 schedule = schedule[
     [
@@ -211,28 +171,19 @@ schedule = schedule.rename(
     }
 )
 
-
-# ============================================================
 # STEP 11: SORT BY DEPARTURE TIME
-# ============================================================
 
 schedule = schedule.sort_values(
     by="departure_minutes"
 ).reset_index(drop=True)
 
-
-# ============================================================
 # STEP 12: REMOVE DUPLICATE TRIPS
-# ============================================================
 
 schedule = schedule.drop_duplicates(
     subset=["route_id", "trip_id"]
 )
 
-
-# ============================================================
 # STEP 13: SAVE PROCESSED DATASET
-# ============================================================
 
 output_path = (
     "data/processed/candidate_bus_schedule.csv"
@@ -243,10 +194,7 @@ schedule.to_csv(
     index=False
 )
 
-
-# ============================================================
 # STEP 14: DISPLAY RESULTS
-# ============================================================
 
 print("\n" + "=" * 65)
 print("CROWDWISE - CANDIDATE BUS SCHEDULE")
