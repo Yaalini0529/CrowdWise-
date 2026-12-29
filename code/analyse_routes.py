@@ -2,7 +2,6 @@
 import pandas as pd
 import os
 
-# Read only the columns we need
 file_path = "data/processed/mtc_stop_schedule.csv"
 
 print("Loading processed bus schedule...")
@@ -25,7 +24,6 @@ df = pd.read_csv(
 
 print("Dataset loaded!")
 
-# Calculate route statistics
 route_summary = (
     df.groupby(
         ["route_id", "route_short_name", "route_long_name"]
@@ -37,13 +35,11 @@ route_summary = (
     .reset_index()
 )
 
-# Sort routes by number of scheduled trips
 route_summary = route_summary.sort_values(
     by="total_trips",
     ascending=False
 )
 
-# Save the summary
 os.makedirs("data/processed", exist_ok=True)
 
 route_summary.to_csv(
