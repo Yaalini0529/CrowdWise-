@@ -1,0 +1,377 @@
+route_id,route_short_name,route_long_name,service_id,trip_id,departure_time,arrival_time,journey_duration_minutes,departure_minutes,arrival_minutes,time_period,simulated_occupancy_before,simulated_passenger_demand,simulated_available_capacity,simulated_passengers_boarded,simulated_occupancy_after,simulated_boarding_probability,simulated_crowd_level
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,99082,00:41:00,00:52:00,11.0,41.0,52.0,Non Peak,22,5,28,5,27,1.0,Medium
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,58886,00:52:00,01:04:00,12.0,52.0,64.0,Non Peak,14,10,36,10,24,1.0,Medium
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,30027,00:59:00,01:11:00,12.0,59.0,71.0,Non Peak,28,7,22,7,35,1.0,High
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,30169,01:14:00,01:26:00,12.0,74.0,86.0,Non Peak,30,6,20,6,36,1.0,High
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,62556,01:20:00,01:32:00,12.0,80.0,92.0,Non Peak,6,1,44,1,7,1.0,Low
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,30197,01:26:00,01:38:00,12.0,86.0,98.0,Non Peak,12,10,38,10,22,1.0,Medium
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,30211,01:32:00,01:44:00,12.0,92.0,104.0,Non Peak,23,8,27,8,31,1.0,Medium
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,30225,01:47:00,01:59:00,12.0,107.0,119.0,Non Peak,19,6,31,6,25,1.0,Medium
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,34088,02:20:00,02:32:00,12.0,140.0,152.0,Non Peak,22,9,28,9,31,1.0,Medium
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,99064,02:21:00,02:32:00,11.0,141.0,152.0,Non Peak,13,9,37,9,22,1.0,Medium
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,99074,02:51:00,03:02:00,11.0,171.0,182.0,Non Peak,27,5,23,5,32,1.0,Medium
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,30043,02:55:00,03:07:00,12.0,175.0,187.0,Non Peak,28,7,22,7,35,1.0,High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,98874,03:11:00,03:22:00,11.0,191.0,202.0,Non Peak,21,11,29,11,32,1.0,Medium
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,30141,03:27:00,03:39:00,12.0,207.0,219.0,Non Peak,31,12,19,12,43,1.0,High
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,70076,03:37:00,03:49:00,12.0,217.0,229.0,Non Peak,26,4,24,4,30,1.0,Medium
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,58888,03:42:00,03:54:00,12.0,222.0,234.0,Non Peak,15,6,35,6,21,1.0,Medium
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,99084,03:51:00,04:02:00,11.0,231.0,242.0,Non Peak,23,10,27,10,33,1.0,Medium
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,30171,03:52:00,04:04:00,12.0,232.0,244.0,Non Peak,14,4,36,4,18,1.0,Low
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,30029,03:54:00,04:06:00,12.0,234.0,246.0,Non Peak,29,9,21,9,38,1.0,High
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,30199,04:02:00,04:14:00,12.0,242.0,254.0,Non Peak,22,6,28,6,28,1.0,Medium
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,30213,04:07:00,04:19:00,12.0,247.0,259.0,Non Peak,21,6,29,6,27,1.0,Medium
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,62558,04:12:00,04:24:00,12.0,252.0,264.0,Non Peak,17,10,33,10,27,1.0,Medium
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,30227,04:17:00,04:29:00,12.0,257.0,269.0,Non Peak,32,12,18,12,44,1.0,High
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,34033,04:22:00,04:34:00,12.0,262.0,274.0,Non Peak,21,3,29,3,24,1.0,Medium
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,98986,04:31:00,04:42:00,11.0,271.0,282.0,Non Peak,17,5,33,5,22,1.0,Medium
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,30007,04:32:00,04:44:00,12.0,272.0,284.0,Non Peak,19,18,31,18,37,1.0,High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,98838,04:41:00,04:52:00,11.0,281.0,292.0,Non Peak,24,8,26,8,32,1.0,Medium
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,34047,04:46:00,04:58:00,12.0,286.0,298.0,Non Peak,25,9,25,9,34,1.0,Medium
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,30105,04:54:00,05:06:00,12.0,294.0,306.0,Non Peak,25,8,25,8,33,1.0,Medium
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,98876,05:01:00,05:12:00,11.0,301.0,312.0,Non Peak,23,4,27,4,27,1.0,Medium
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,58902,05:02:00,05:14:00,12.0,302.0,314.0,Non Peak,39,8,11,8,47,1.0,Very High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,99006,05:11:00,05:22:00,11.0,311.0,322.0,Non Peak,17,6,33,6,23,1.0,Medium
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,101511,05:11:00,05:22:00,11.0,311.0,322.0,Non Peak,16,11,34,11,27,1.0,Medium
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,98886,05:21:00,05:32:00,11.0,321.0,332.0,Non Peak,13,5,37,5,18,1.0,Low
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,99046,05:26:00,05:37:00,11.0,326.0,337.0,Non Peak,25,7,25,7,32,1.0,Medium
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,30119,05:26:00,05:38:00,12.0,326.0,338.0,Non Peak,31,10,19,10,41,1.0,High
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,30177,05:34:00,05:46:00,12.0,334.0,346.0,Non Peak,21,14,29,14,35,1.0,High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,99087,05:41:00,05:52:00,11.0,341.0,352.0,Non Peak,13,6,37,6,19,1.0,Low
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,98896,05:51:00,06:02:00,11.0,351.0,362.0,Non Peak,13,4,37,4,17,1.0,Low
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,99016,05:56:00,06:07:00,11.0,356.0,367.0,Non Peak,25,5,25,5,30,1.0,Medium
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,71889,05:57:00,06:09:00,12.0,357.0,369.0,Non Peak,28,6,22,6,34,1.0,Medium
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,99097,06:01:00,06:12:00,11.0,361.0,372.0,Non Peak,24,2,26,2,26,1.0,Medium
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,100480,06:02:00,06:14:00,12.0,362.0,374.0,Non Peak,17,9,33,9,26,1.0,Medium
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,84010,06:06:00,06:18:00,12.0,366.0,378.0,Non Peak,24,7,26,7,31,1.0,Medium
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,98916,06:06:00,06:17:00,11.0,366.0,377.0,Non Peak,21,3,29,3,24,1.0,Medium
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,99157,06:21:00,06:32:00,11.0,381.0,392.0,Non Peak,22,4,28,4,26,1.0,Medium
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,98906,06:26:00,06:37:00,11.0,386.0,397.0,Non Peak,27,6,23,6,33,1.0,Medium
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,100362,06:27:00,06:39:00,12.0,387.0,399.0,Non Peak,24,13,26,13,37,1.0,High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,99178,06:31:00,06:42:00,11.0,391.0,402.0,Non Peak,25,3,25,3,28,1.0,Medium
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,99107,06:41:00,06:52:00,11.0,401.0,412.0,Non Peak,21,7,29,7,28,1.0,Medium
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,100398,06:42:00,06:54:00,12.0,402.0,414.0,Non Peak,24,6,26,6,30,1.0,Medium
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,99036,06:46:00,06:57:00,11.0,406.0,417.0,Non Peak,25,7,25,7,32,1.0,Medium
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,34075,06:46:00,06:58:00,12.0,406.0,418.0,Non Peak,10,6,40,6,16,1.0,Low
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,94466,06:50:00,07:02:00,12.0,410.0,422.0,Non Peak,19,13,31,13,32,1.0,Medium
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,94456,06:50:00,07:02:00,12.0,410.0,422.0,Non Peak,18,4,32,4,22,1.0,Medium
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,98966,06:55:00,07:06:00,11.0,415.0,426.0,Non Peak,15,9,35,9,24,1.0,Medium
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,98848,07:03:00,07:14:00,11.0,423.0,434.0,Morning Peak,35,16,15,15,50,0.9375,Very High
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,100446,07:07:00,07:19:00,12.0,427.0,439.0,Morning Peak,50,21,0,0,50,0.0,Very High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,98926,07:07:00,07:18:00,11.0,427.0,438.0,Morning Peak,30,16,20,16,46,1.0,Very High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,99117,07:09:00,07:20:00,11.0,429.0,440.0,Morning Peak,45,17,5,5,50,0.29411764705882354,Very High
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,30251,07:10:00,07:22:00,12.0,430.0,442.0,Morning Peak,26,20,24,20,46,1.0,Very High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,98976,07:13:00,07:24:00,11.0,433.0,444.0,Morning Peak,34,12,16,12,46,1.0,Very High
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,34035,07:14:00,07:26:00,12.0,434.0,446.0,Morning Peak,40,14,10,10,50,0.7142857142857143,Very High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,99211,07:16:00,07:27:00,11.0,436.0,447.0,Morning Peak,42,22,8,8,50,0.36363636363636365,Very High
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,30009,07:20:00,07:32:00,12.0,440.0,452.0,Morning Peak,45,14,5,5,50,0.35714285714285715,Very High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,98936,07:21:00,07:32:00,11.0,441.0,452.0,Morning Peak,43,17,7,7,50,0.4117647058823529,Very High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,98988,07:26:00,07:37:00,11.0,446.0,457.0,Morning Peak,34,16,16,16,50,1.0,Very High
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,100386,07:27:00,07:39:00,12.0,447.0,459.0,Morning Peak,35,14,15,14,49,1.0,Very High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,99231,07:31:00,07:42:00,11.0,451.0,462.0,Morning Peak,44,11,6,6,50,0.5454545454545454,Very High
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,34049,07:36:00,07:48:00,12.0,456.0,468.0,Morning Peak,37,18,13,13,50,0.7222222222222222,Very High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,98840,07:36:00,07:47:00,11.0,456.0,467.0,Morning Peak,27,25,23,23,50,0.92,Very High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,98946,07:41:00,07:52:00,11.0,461.0,472.0,Morning Peak,28,10,22,10,38,1.0,High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,99026,07:41:00,07:52:00,11.0,461.0,472.0,Morning Peak,30,22,20,20,50,0.9090909090909091,Very High
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,30107,07:44:00,07:56:00,12.0,464.0,476.0,Morning Peak,43,12,7,7,50,0.5833333333333334,Very High
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,100340,07:47:00,07:59:00,12.0,467.0,479.0,Morning Peak,40,16,10,10,50,0.625,Very High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,101513,07:51:00,08:02:00,11.0,471.0,482.0,Morning Peak,43,13,7,7,50,0.5384615384615384,Very High
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,58904,07:52:00,08:04:00,12.0,472.0,484.0,Morning Peak,36,18,14,14,50,0.7777777777777778,Very High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,98956,07:56:00,08:07:00,11.0,476.0,487.0,Morning Peak,38,10,12,10,48,1.0,Very High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,98878,08:01:00,08:12:00,11.0,481.0,492.0,Morning Peak,42,13,8,8,50,0.6153846153846154,Very High
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,30274,08:04:00,08:16:00,12.0,484.0,496.0,Morning Peak,37,25,13,13,50,0.52,Very High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,114869,08:06:00,08:17:00,11.0,486.0,497.0,Morning Peak,41,11,9,9,50,0.8181818181818182,Very High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,99008,08:11:00,08:22:00,11.0,491.0,502.0,Morning Peak,32,17,18,17,49,1.0,Very High
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,30232,08:12:00,08:24:00,12.0,492.0,504.0,Morning Peak,36,21,14,14,50,0.6666666666666666,Very High
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,30121,08:18:00,08:30:00,12.0,498.0,510.0,Morning Peak,36,16,14,14,50,0.875,Very High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,98888,08:21:00,08:32:00,11.0,501.0,512.0,Morning Peak,27,13,23,13,40,1.0,High
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,30179,08:30:00,08:42:00,12.0,510.0,522.0,Morning Peak,43,21,7,7,50,0.3333333333333333,Very High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,116826,08:31:00,08:42:00,11.0,511.0,522.0,Morning Peak,33,19,17,17,50,0.8947368421052632,Very High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,99127,08:36:00,08:47:00,11.0,516.0,527.0,Morning Peak,37,14,13,13,50,0.9285714285714286,Very High
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,100352,08:37:00,08:49:00,12.0,517.0,529.0,Morning Peak,43,19,7,7,50,0.3684210526315789,Very High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,99048,08:41:00,08:52:00,11.0,521.0,532.0,Morning Peak,41,10,9,9,50,0.9,Very High
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,76120,08:42:00,08:54:00,12.0,522.0,534.0,Morning Peak,44,21,6,6,50,0.2857142857142857,Very High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,99253,08:46:00,08:57:00,11.0,526.0,537.0,Morning Peak,36,15,14,14,50,0.9333333333333333,Very High
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,71891,08:47:00,08:59:00,12.0,527.0,539.0,Morning Peak,36,13,14,13,49,1.0,Very High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,99089,08:51:00,09:02:00,11.0,531.0,542.0,Morning Peak,36,14,14,14,50,1.0,Very High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,99137,08:56:00,09:07:00,11.0,536.0,547.0,Morning Peak,24,13,26,13,37,1.0,High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,99242,09:01:00,09:12:00,11.0,541.0,552.0,Morning Peak,25,16,25,16,41,1.0,High
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,84012,09:06:00,09:18:00,12.0,546.0,558.0,Morning Peak,28,16,22,16,44,1.0,High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,98898,09:06:00,09:17:00,11.0,546.0,557.0,Morning Peak,29,15,21,15,44,1.0,High
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,30264,09:07:00,09:19:00,12.0,547.0,559.0,Morning Peak,42,11,8,8,50,0.7272727272727273,Very High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,99018,09:11:00,09:22:00,11.0,551.0,562.0,Morning Peak,30,11,20,11,41,1.0,High
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,100412,09:12:00,09:24:00,12.0,552.0,564.0,Morning Peak,36,12,14,12,48,1.0,Very High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,99099,09:16:00,09:27:00,11.0,556.0,567.0,Morning Peak,47,23,3,3,50,0.13043478260869565,Very High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,99147,09:21:00,09:32:00,11.0,561.0,572.0,Morning Peak,34,17,16,16,50,0.9411764705882353,Very High
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,76108,09:22:00,09:34:00,12.0,562.0,574.0,Morning Peak,45,15,5,5,50,0.3333333333333333,Very High
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,100424,09:22:00,09:34:00,12.0,562.0,574.0,Morning Peak,32,20,18,18,50,0.9,Very High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,99159,09:26:00,09:37:00,11.0,566.0,577.0,Morning Peak,35,16,15,15,50,0.9375,Very High
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,30241,09:32:00,09:44:00,12.0,572.0,584.0,Morning Peak,31,23,19,19,50,0.8260869565217391,Very High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,98908,09:36:00,09:47:00,11.0,576.0,587.0,Morning Peak,34,7,16,7,41,1.0,High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,99167,09:41:00,09:52:00,11.0,581.0,592.0,Morning Peak,44,20,6,6,50,0.3,Very High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,99180,09:46:00,09:57:00,11.0,586.0,597.0,Morning Peak,23,19,27,19,42,1.0,High
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,100376,09:47:00,09:59:00,12.0,587.0,599.0,Morning Peak,42,15,8,8,50,0.5333333333333333,Very High
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,34077,09:51:00,10:03:00,12.0,591.0,603.0,Morning Peak,41,13,9,9,50,0.6923076923076923,Very High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,98918,09:51:00,10:02:00,11.0,591.0,602.0,Morning Peak,32,15,18,15,47,1.0,Very High
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,94468,09:55:00,10:07:00,12.0,595.0,607.0,Morning Peak,27,11,23,11,38,1.0,High
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,94458,09:55:00,10:07:00,12.0,595.0,607.0,Morning Peak,40,15,10,10,50,0.6666666666666666,Very High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,99109,09:56:00,10:07:00,11.0,596.0,607.0,Morning Peak,33,14,17,14,47,1.0,Very High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,98968,10:01:00,10:12:00,11.0,601.0,612.0,Non Peak,22,9,28,9,31,1.0,Medium
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,114911,10:03:00,10:14:00,11.0,603.0,614.0,Non Peak,20,15,30,15,35,1.0,High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,99285,10:06:00,10:17:00,11.0,606.0,617.0,Non Peak,33,6,17,6,39,1.0,High
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,100470,10:07:00,10:19:00,12.0,607.0,619.0,Non Peak,20,7,30,7,27,1.0,Medium
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,114925,10:11:00,10:22:00,11.0,611.0,622.0,Non Peak,12,7,38,7,19,1.0,Low
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,98850,10:16:00,10:27:00,11.0,616.0,627.0,Non Peak,21,10,29,10,31,1.0,Medium
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,98928,10:21:00,10:32:00,11.0,621.0,632.0,Non Peak,22,12,28,12,34,1.0,Medium
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,30253,10:22:00,10:34:00,12.0,622.0,634.0,Non Peak,33,13,17,13,46,1.0,Very High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,99119,10:26:00,10:37:00,11.0,626.0,637.0,Non Peak,27,4,23,4,31,1.0,Medium
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,34037,10:27:00,10:39:00,12.0,627.0,639.0,Non Peak,25,8,25,8,33,1.0,Medium
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,100436,10:27:00,10:39:00,12.0,627.0,639.0,Non Peak,34,7,16,7,41,1.0,High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,99038,10:31:00,10:42:00,11.0,631.0,642.0,Non Peak,10,8,40,8,18,1.0,Low
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,30011,10:34:00,10:46:00,12.0,634.0,646.0,Non Peak,17,11,33,11,28,1.0,Medium
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,98978,10:36:00,10:47:00,11.0,636.0,647.0,Non Peak,13,13,37,13,26,1.0,Medium
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,98938,10:41:00,10:52:00,11.0,641.0,652.0,Non Peak,17,3,33,3,20,1.0,Medium
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,98990,10:46:00,10:57:00,11.0,646.0,657.0,Non Peak,9,1,41,1,10,1.0,Low
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,114885,10:48:00,10:59:00,11.0,648.0,659.0,Non Peak,25,6,25,6,31,1.0,Medium
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,99233,10:51:00,11:02:00,11.0,651.0,662.0,Non Peak,18,10,32,10,28,1.0,Medium
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,34051,10:51:00,11:03:00,12.0,651.0,663.0,Non Peak,10,5,40,5,15,1.0,Low
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,99213,10:56:00,11:07:00,11.0,656.0,667.0,Non Peak,12,8,38,8,20,1.0,Medium
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,30109,10:59:00,11:11:00,12.0,659.0,671.0,Non Peak,25,12,25,12,37,1.0,High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,98842,11:01:00,11:12:00,11.0,661.0,672.0,Non Peak,27,8,23,8,35,1.0,High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,99028,11:06:00,11:17:00,11.0,666.0,677.0,Non Peak,36,6,14,6,42,1.0,High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,101515,11:11:00,11:22:00,11.0,671.0,682.0,Non Peak,43,8,7,7,50,0.875,Very High
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,58906,11:12:00,11:24:00,12.0,672.0,684.0,Non Peak,25,6,25,6,31,1.0,Medium
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,98948,11:16:00,11:27:00,11.0,676.0,687.0,Non Peak,12,6,38,6,18,1.0,Low
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,114899,11:18:00,11:29:00,11.0,678.0,689.0,Non Peak,3,7,47,7,10,1.0,Low
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,30276,11:19:00,11:31:00,12.0,679.0,691.0,Non Peak,24,8,26,8,32,1.0,Medium
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,98880,11:21:00,11:32:00,11.0,681.0,692.0,Non Peak,13,12,37,12,25,1.0,Medium
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,99262,11:23:00,11:34:00,11.0,683.0,694.0,Non Peak,17,6,33,6,23,1.0,Medium
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,98958,11:26:00,11:37:00,11.0,686.0,697.0,Non Peak,15,12,35,12,27,1.0,Medium
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,99010,11:31:00,11:42:00,11.0,691.0,702.0,Non Peak,19,6,31,6,25,1.0,Medium
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,98890,11:36:00,11:47:00,11.0,696.0,707.0,Non Peak,29,12,21,12,41,1.0,High
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,30123,11:36:00,11:48:00,12.0,696.0,708.0,Non Peak,23,4,27,4,27,1.0,Medium
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,100460,11:42:00,11:54:00,12.0,702.0,714.0,Non Peak,21,5,29,5,26,1.0,Medium
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,99270,11:46:00,11:57:00,11.0,706.0,717.0,Non Peak,12,11,38,11,23,1.0,Medium
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,30181,11:50:00,12:02:00,12.0,710.0,722.0,Non Peak,9,11,41,11,20,1.0,Medium
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,99129,11:51:00,12:02:00,11.0,711.0,722.0,Non Peak,16,6,34,6,22,1.0,Medium
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,30234,11:52:00,12:04:00,12.0,712.0,724.0,Non Peak,22,7,28,7,29,1.0,Medium
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,76122,12:02:00,12:14:00,12.0,722.0,734.0,Non Peak,36,6,14,6,42,1.0,High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,99278,12:06:00,12:17:00,11.0,726.0,737.0,Non Peak,21,10,29,10,31,1.0,Medium
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,99091,12:11:00,12:22:00,11.0,731.0,742.0,Non Peak,28,7,22,7,35,1.0,High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,99139,12:15:00,12:26:00,11.0,735.0,746.0,Non Peak,16,8,34,8,24,1.0,Medium
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,99244,12:19:00,12:30:00,11.0,739.0,750.0,Non Peak,11,6,39,6,17,1.0,Low
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,98900,12:23:00,12:34:00,11.0,743.0,754.0,Non Peak,12,15,38,15,27,1.0,Medium
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,84014,12:26:00,12:38:00,12.0,746.0,758.0,Non Peak,16,5,34,5,21,1.0,Medium
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,99050,12:27:00,12:38:00,11.0,747.0,758.0,Non Peak,37,6,13,6,43,1.0,High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,99020,12:31:00,12:42:00,11.0,751.0,762.0,Non Peak,13,7,37,7,20,1.0,Medium
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,100484,12:32:00,12:44:00,12.0,752.0,764.0,Non Peak,29,8,21,8,37,1.0,High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,99101,12:36:00,12:47:00,11.0,756.0,767.0,Non Peak,13,10,37,10,23,1.0,Medium
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,30266,12:37:00,12:49:00,12.0,757.0,769.0,Non Peak,29,8,21,8,37,1.0,High
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,76110,12:42:00,12:54:00,12.0,762.0,774.0,Non Peak,25,9,25,9,34,1.0,Medium
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,99161,12:46:00,12:57:00,11.0,766.0,777.0,Non Peak,19,8,31,8,27,1.0,Medium
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,100366,12:52:00,13:04:00,12.0,772.0,784.0,Non Peak,22,16,28,16,38,1.0,High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,98910,12:56:00,13:07:00,11.0,776.0,787.0,Non Peak,15,8,35,8,23,1.0,Medium
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,30243,13:02:00,13:14:00,12.0,782.0,794.0,Non Peak,26,9,24,9,35,1.0,High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,99169,13:05:00,13:16:00,11.0,785.0,796.0,Non Peak,16,6,34,6,22,1.0,Medium
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,34079,13:06:00,13:18:00,12.0,786.0,798.0,Non Peak,12,9,38,9,21,1.0,Medium
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,99182,13:09:00,13:20:00,11.0,789.0,800.0,Non Peak,10,7,40,7,17,1.0,Low
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,94460,13:10:00,13:22:00,12.0,790.0,802.0,Non Peak,23,14,27,14,37,1.0,High
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,94470,13:10:00,13:22:00,12.0,790.0,802.0,Non Peak,35,7,15,7,42,1.0,High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,99056,13:13:00,13:24:00,11.0,793.0,804.0,Non Peak,21,13,29,13,34,1.0,Medium
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,98920,13:16:00,13:27:00,11.0,796.0,807.0,Non Peak,19,7,31,7,26,1.0,Medium
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,99111,13:21:00,13:32:00,11.0,801.0,812.0,Non Peak,22,8,28,8,30,1.0,Medium
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,100402,13:22:00,13:34:00,12.0,802.0,814.0,Non Peak,32,10,18,10,42,1.0,High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,98970,13:26:00,13:37:00,11.0,806.0,817.0,Non Peak,22,6,28,6,28,1.0,Medium
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,30255,13:30:00,13:42:00,12.0,810.0,822.0,Non Peak,19,9,31,9,28,1.0,Medium
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,34039,13:32:00,13:44:00,12.0,812.0,824.0,Non Peak,31,9,19,9,40,1.0,High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,99149,13:36:00,13:47:00,11.0,816.0,827.0,Non Peak,23,8,27,8,31,1.0,Medium
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,98852,13:39:00,13:50:00,11.0,819.0,830.0,Non Peak,32,6,18,6,38,1.0,High
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,100450,13:42:00,13:54:00,12.0,822.0,834.0,Non Peak,23,8,27,8,31,1.0,Medium
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,99066,13:43:00,13:54:00,11.0,823.0,834.0,Non Peak,10,14,40,14,24,1.0,Medium
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,34094,13:44:00,13:56:00,12.0,824.0,836.0,Non Peak,11,8,39,8,19,1.0,Low
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,98930,13:47:00,13:58:00,11.0,827.0,838.0,Non Peak,33,13,17,13,46,1.0,Very High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,99121,13:51:00,14:02:00,11.0,831.0,842.0,Non Peak,34,13,16,13,47,1.0,Very High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,98980,13:56:00,14:07:00,11.0,836.0,847.0,Non Peak,19,7,31,7,26,1.0,Medium
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,34053,13:56:00,14:08:00,12.0,836.0,848.0,Non Peak,19,9,31,9,28,1.0,Medium
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,30013,14:00:00,14:12:00,12.0,840.0,852.0,Non Peak,34,8,16,8,42,1.0,High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,98940,14:01:00,14:12:00,11.0,841.0,852.0,Non Peak,11,12,39,12,23,1.0,Medium
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,100390,14:02:00,14:14:00,12.0,842.0,854.0,Non Peak,15,4,35,4,19,1.0,Low
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,30111,14:04:00,14:16:00,12.0,844.0,856.0,Non Peak,27,11,23,11,38,1.0,High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,98992,14:05:00,14:16:00,11.0,845.0,856.0,Non Peak,17,6,33,6,23,1.0,Medium
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,70066,14:07:00,14:19:00,12.0,847.0,859.0,Non Peak,22,10,28,10,32,1.0,Medium
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,99235,14:09:00,14:20:00,11.0,849.0,860.0,Non Peak,19,10,31,10,29,1.0,Medium
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,58908,14:12:00,14:24:00,12.0,852.0,864.0,Non Peak,25,6,25,6,31,1.0,Medium
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,98866,14:13:00,14:24:00,11.0,853.0,864.0,Non Peak,31,12,19,12,43,1.0,High
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,30035,14:16:00,14:28:00,12.0,856.0,868.0,Non Peak,23,8,27,8,31,1.0,Medium
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,98844,14:17:00,14:28:00,11.0,857.0,868.0,Non Peak,25,1,25,1,26,1.0,Medium
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,99040,14:21:00,14:32:00,11.0,861.0,872.0,Non Peak,4,6,46,6,10,1.0,Low
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,99030,14:23:00,14:34:00,11.0,863.0,874.0,Non Peak,20,12,30,12,32,1.0,Medium
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,30278,14:24:00,14:36:00,12.0,864.0,876.0,Non Peak,15,12,35,12,27,1.0,Medium
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,100344,14:27:00,14:39:00,12.0,867.0,879.0,Non Peak,12,13,38,13,25,1.0,Medium
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,101517,14:27:00,14:38:00,11.0,867.0,878.0,Non Peak,13,7,37,7,20,1.0,Medium
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,98950,14:31:00,14:42:00,11.0,871.0,882.0,Non Peak,17,4,33,4,21,1.0,Medium
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,99215,14:33:00,14:44:00,11.0,873.0,884.0,Non Peak,27,3,23,3,30,1.0,Medium
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,98882,14:35:00,14:46:00,11.0,875.0,886.0,Non Peak,9,8,41,8,17,1.0,Low
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,30125,14:36:00,14:48:00,12.0,876.0,888.0,Non Peak,22,10,28,10,32,1.0,Medium
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,99076,14:43:00,14:54:00,11.0,883.0,894.0,Non Peak,16,6,34,6,22,1.0,Medium
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,98960,14:47:00,14:58:00,11.0,887.0,898.0,Non Peak,17,10,33,10,27,1.0,Medium
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,30183,14:50:00,15:02:00,12.0,890.0,902.0,Non Peak,30,8,20,8,38,1.0,High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,99012,14:51:00,15:02:00,11.0,891.0,902.0,Non Peak,24,8,26,8,32,1.0,Medium
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,58894,14:52:00,15:04:00,12.0,892.0,904.0,Non Peak,33,10,17,10,43,1.0,High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,98892,14:56:00,15:07:00,11.0,896.0,907.0,Non Peak,19,10,31,10,29,1.0,Medium
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,30236,14:57:00,15:09:00,12.0,897.0,909.0,Non Peak,16,10,34,10,26,1.0,Medium
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,76124,15:02:00,15:14:00,12.0,902.0,914.0,Non Peak,20,8,30,8,28,1.0,Medium
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,30133,15:06:00,15:18:00,12.0,906.0,918.0,Non Peak,24,8,26,8,32,1.0,Medium
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,99131,15:06:00,15:17:00,11.0,906.0,917.0,Non Peak,21,5,29,5,26,1.0,Medium
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,100356,15:07:00,15:19:00,12.0,907.0,919.0,Non Peak,13,6,37,6,19,1.0,Low
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,71881,15:17:00,15:29:00,12.0,917.0,929.0,Non Peak,23,5,27,5,28,1.0,Medium
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,30021,15:19:00,15:31:00,12.0,919.0,931.0,Non Peak,24,6,26,6,30,1.0,Medium
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,99093,15:21:00,15:32:00,11.0,921.0,932.0,Non Peak,40,10,10,10,50,1.0,Very High
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,84016,15:26:00,15:38:00,12.0,926.0,938.0,Non Peak,37,5,13,5,42,1.0,High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,99141,15:26:00,15:37:00,11.0,926.0,937.0,Non Peak,13,7,37,7,20,1.0,Medium
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,30163,15:30:00,15:42:00,12.0,930.0,942.0,Non Peak,20,9,30,9,29,1.0,Medium
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,99246,15:31:00,15:42:00,11.0,931.0,942.0,Non Peak,8,9,42,9,17,1.0,Low
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,100416,15:32:00,15:44:00,12.0,932.0,944.0,Non Peak,17,7,33,7,24,1.0,Medium
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,98902,15:36:00,15:47:00,11.0,936.0,947.0,Non Peak,23,8,27,8,31,1.0,Medium
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,62550,15:37:00,15:49:00,12.0,937.0,949.0,Non Peak,32,9,18,9,41,1.0,High
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,103688,15:39:00,15:51:00,12.0,939.0,951.0,Non Peak,16,7,34,7,23,1.0,Medium
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,99022,15:41:00,15:52:00,11.0,941.0,952.0,Non Peak,15,4,35,4,19,1.0,Low
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,76112,15:42:00,15:54:00,12.0,942.0,954.0,Non Peak,5,4,45,4,9,1.0,Low
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,99103,15:46:00,15:57:00,11.0,946.0,957.0,Non Peak,19,4,31,4,23,1.0,Medium
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,30191,15:46:00,15:58:00,12.0,946.0,958.0,Non Peak,14,16,36,16,30,1.0,Medium
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,30205,15:50:00,16:02:00,12.0,950.0,962.0,Non Peak,18,9,32,9,27,1.0,Medium
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,30268,15:52:00,16:04:00,12.0,952.0,964.0,Non Peak,15,5,35,5,20,1.0,Medium
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,99151,15:54:00,16:05:00,11.0,954.0,965.0,Non Peak,19,10,31,10,29,1.0,Medium
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,99163,16:01:00,16:12:00,11.0,961.0,972.0,Evening Peak,26,14,24,14,40,1.0,High
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,30219,16:02:00,16:14:00,12.0,962.0,974.0,Evening Peak,30,15,20,15,45,1.0,Very High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,98912,16:06:00,16:17:00,11.0,966.0,977.0,Evening Peak,50,21,0,0,50,0.0,Very High
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,34081,16:06:00,16:18:00,12.0,966.0,978.0,Evening Peak,32,16,18,16,48,1.0,Very High
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,100428,16:07:00,16:19:00,12.0,967.0,979.0,Evening Peak,33,20,17,17,50,0.85,Very High
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,94472,16:10:00,16:22:00,12.0,970.0,982.0,Evening Peak,50,10,0,0,50,0.0,Very High
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,94462,16:10:00,16:22:00,12.0,970.0,982.0,Evening Peak,50,19,0,0,50,0.0,Very High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,99171,16:11:00,16:22:00,11.0,971.0,982.0,Evening Peak,31,17,19,17,48,1.0,Very High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,114917,16:13:00,16:24:00,11.0,973.0,984.0,Evening Peak,37,8,13,8,45,1.0,Very High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,99184,16:15:00,16:26:00,11.0,975.0,986.0,Evening Peak,43,13,7,7,50,0.5384615384615384,Very High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,99058,16:19:00,16:30:00,11.0,979.0,990.0,Evening Peak,50,22,0,0,50,0.0,Very High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,99052,16:21:00,16:32:00,11.0,981.0,992.0,Evening Peak,32,14,18,14,46,1.0,Very High
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,30245,16:22:00,16:34:00,12.0,982.0,994.0,Evening Peak,40,19,10,10,50,0.5263157894736842,Very High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,98922,16:23:00,16:34:00,11.0,983.0,994.0,Evening Peak,46,11,4,4,50,0.36363636363636365,Very High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,114877,16:25:00,16:36:00,11.0,985.0,996.0,Evening Peak,43,21,7,7,50,0.3333333333333333,Very High
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,100380,16:27:00,16:39:00,12.0,987.0,999.0,Evening Peak,39,23,11,11,50,0.4782608695652174,Very High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,99113,16:27:00,16:38:00,11.0,987.0,998.0,Evening Peak,39,25,11,11,50,0.44,Very High
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,30257,16:30:00,16:42:00,12.0,990.0,1002.0,Evening Peak,31,14,19,14,45,1.0,Very High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,98972,16:31:00,16:42:00,11.0,991.0,1002.0,Evening Peak,38,15,12,12,50,0.8,Very High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,99265,16:33:00,16:44:00,11.0,993.0,1004.0,Evening Peak,38,22,12,12,50,0.5454545454545454,Very High
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,34041,16:34:00,16:46:00,12.0,994.0,1006.0,Evening Peak,44,18,6,6,50,0.3333333333333333,Very High
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,100474,16:42:00,16:54:00,12.0,1002.0,1014.0,Evening Peak,38,14,12,12,50,0.8571428571428571,Very High
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,34096,16:44:00,16:56:00,12.0,1004.0,1016.0,Evening Peak,46,11,4,4,50,0.36363636363636365,Very High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,98854,16:45:00,16:56:00,11.0,1005.0,1016.0,Evening Peak,48,14,2,2,50,0.14285714285714285,Very High
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,30015,16:46:00,16:58:00,12.0,1006.0,1018.0,Evening Peak,43,13,7,7,50,0.5384615384615384,Very High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,99068,16:49:00,17:00:00,11.0,1009.0,1020.0,Evening Peak,43,14,7,7,50,0.5,Very High
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,70048,16:52:00,17:04:00,12.0,1012.0,1024.0,Evening Peak,42,15,8,8,50,0.5333333333333333,Very High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,98932,16:53:00,17:04:00,11.0,1013.0,1024.0,Evening Peak,40,13,10,10,50,0.7692307692307693,Very High
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,34055,16:54:00,17:06:00,12.0,1014.0,1026.0,Evening Peak,36,15,14,14,50,0.9333333333333333,Very High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,116832,16:56:00,17:07:00,11.0,1016.0,1027.0,Evening Peak,43,16,7,7,50,0.4375,Very High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,99123,16:59:00,17:10:00,11.0,1019.0,1030.0,Evening Peak,39,14,11,11,50,0.7857142857142857,Very High
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,100440,17:02:00,17:14:00,12.0,1022.0,1034.0,Evening Peak,50,25,0,0,50,0.0,Very High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,98982,17:03:00,17:14:00,11.0,1023.0,1034.0,Evening Peak,50,22,0,0,50,0.0,Very High
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,30113,17:04:00,17:16:00,12.0,1024.0,1036.0,Evening Peak,45,8,5,5,50,0.625,Very High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,98942,17:06:00,17:17:00,11.0,1026.0,1037.0,Evening Peak,34,15,16,15,49,1.0,Very High
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,70068,17:08:00,17:20:00,12.0,1028.0,1040.0,Evening Peak,33,17,17,17,50,1.0,Very High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,98994,17:09:00,17:20:00,11.0,1029.0,1040.0,Evening Peak,50,19,0,0,50,0.0,Very High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,99273,17:11:00,17:22:00,11.0,1031.0,1042.0,Evening Peak,42,18,8,8,50,0.4444444444444444,Very High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,99237,17:13:00,17:24:00,11.0,1033.0,1044.0,Evening Peak,44,21,6,6,50,0.2857142857142857,Very High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,114891,17:15:00,17:26:00,11.0,1035.0,1046.0,Evening Peak,26,17,24,17,43,1.0,High
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,30037,17:16:00,17:28:00,12.0,1036.0,1048.0,Evening Peak,49,21,1,1,50,0.047619047619047616,Very High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,98868,17:17:00,17:28:00,11.0,1037.0,1048.0,Evening Peak,44,15,6,6,50,0.4,Very High
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,58910,17:19:00,17:31:00,12.0,1039.0,1051.0,Evening Peak,33,14,17,14,47,1.0,Very High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,98846,17:21:00,17:32:00,11.0,1041.0,1052.0,Evening Peak,36,12,14,12,48,1.0,Very High
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,30280,17:22:00,17:34:00,12.0,1042.0,1054.0,Evening Peak,44,12,6,6,50,0.5,Very High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,99032,17:26:00,17:37:00,11.0,1046.0,1057.0,Evening Peak,40,17,10,10,50,0.5882352941176471,Very High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,99258,17:28:00,17:39:00,11.0,1048.0,1059.0,Evening Peak,38,13,12,12,50,0.9230769230769231,Very High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,101519,17:31:00,17:42:00,11.0,1051.0,1062.0,Evening Peak,39,19,11,11,50,0.5789473684210527,Very High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,98952,17:36:00,17:47:00,11.0,1056.0,1067.0,Evening Peak,38,16,12,12,50,0.75,Very High
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,30127,17:36:00,17:48:00,12.0,1056.0,1068.0,Evening Peak,43,15,7,7,50,0.4666666666666667,Very High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,114905,17:39:00,17:50:00,11.0,1059.0,1070.0,Evening Peak,50,16,0,0,50,0.0,Very High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,98884,17:41:00,17:52:00,11.0,1061.0,1072.0,Evening Peak,19,17,31,17,36,1.0,High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,99281,17:43:00,17:54:00,11.0,1063.0,1074.0,Evening Peak,38,15,12,12,50,0.8,Very High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,98962,17:45:00,17:56:00,11.0,1065.0,1076.0,Evening Peak,41,14,9,9,50,0.6428571428571429,Very High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,99078,17:49:00,18:00:00,11.0,1069.0,1080.0,Evening Peak,42,12,8,8,50,0.6666666666666666,Very High
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,30185,17:50:00,18:02:00,12.0,1070.0,1082.0,Evening Peak,39,16,11,11,50,0.6875,Very High
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,58896,17:56:00,18:08:00,12.0,1076.0,1088.0,Evening Peak,28,5,22,5,33,1.0,Medium
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,99042,18:01:00,18:12:00,11.0,1081.0,1092.0,Evening Peak,43,15,7,7,50,0.4666666666666667,Very High
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,76126,18:02:00,18:14:00,12.0,1082.0,1094.0,Evening Peak,50,12,0,0,50,0.0,Very High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,99014,18:06:00,18:17:00,11.0,1086.0,1097.0,Evening Peak,28,17,22,17,45,1.0,Very High
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,30135,18:07:00,18:19:00,12.0,1087.0,1099.0,Evening Peak,49,17,1,1,50,0.058823529411764705,Very High
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,71883,18:09:00,18:21:00,12.0,1089.0,1101.0,Evening Peak,39,20,11,11,50,0.55,Very High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,98894,18:11:00,18:22:00,11.0,1091.0,1102.0,Evening Peak,40,15,10,10,50,0.6666666666666666,Very High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,99133,18:16:00,18:27:00,11.0,1096.0,1107.0,Evening Peak,32,21,18,18,50,0.8571428571428571,Very High
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,30023,18:17:00,18:29:00,12.0,1097.0,1109.0,Evening Peak,39,17,11,11,50,0.6470588235294118,Very High
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,103690,18:27:00,18:39:00,12.0,1107.0,1119.0,Evening Peak,50,11,0,0,50,0.0,Very High
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,84018,18:31:00,18:43:00,12.0,1111.0,1123.0,Evening Peak,47,19,3,3,50,0.15789473684210525,Very High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,114933,18:31:00,18:42:00,11.0,1111.0,1122.0,Evening Peak,50,19,0,0,50,0.0,Very High
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,30165,18:35:00,18:47:00,12.0,1115.0,1127.0,Evening Peak,50,9,0,0,50,0.0,Very High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,99095,18:36:00,18:47:00,11.0,1116.0,1127.0,Evening Peak,44,13,6,6,50,0.46153846153846156,Very High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,99290,18:41:00,18:52:00,11.0,1121.0,1132.0,Evening Peak,50,15,0,0,50,0.0,Very High
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,62552,18:42:00,18:54:00,12.0,1122.0,1134.0,Evening Peak,46,16,4,4,50,0.25,Very High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,99143,18:46:00,18:57:00,11.0,1126.0,1137.0,Evening Peak,47,20,3,3,50,0.15,Very High
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,76114,18:47:00,18:59:00,12.0,1127.0,1139.0,Evening Peak,40,16,10,10,50,0.625,Very High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,99217,18:48:00,18:59:00,11.0,1128.0,1139.0,Evening Peak,41,18,9,9,50,0.5,Very High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,99248,18:51:00,19:02:00,11.0,1131.0,1142.0,Evening Peak,34,13,16,13,47,1.0,Very High
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,30193,18:51:00,19:03:00,12.0,1131.0,1143.0,Evening Peak,50,14,0,0,50,0.0,Very High
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,30207,18:55:00,19:07:00,12.0,1135.0,1147.0,Evening Peak,33,15,17,15,48,1.0,Very High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,98904,18:55:00,19:06:00,11.0,1135.0,1146.0,Evening Peak,46,14,4,4,50,0.2857142857142857,Very High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,99024,18:59:00,19:10:00,11.0,1139.0,1150.0,Evening Peak,38,14,12,12,50,0.8571428571428571,Very High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,99105,19:03:00,19:14:00,11.0,1143.0,1154.0,Evening Peak,49,21,1,1,50,0.047619047619047616,Very High
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,30221,19:07:00,19:19:00,12.0,1147.0,1159.0,Evening Peak,48,11,2,2,50,0.18181818181818182,Very High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,99153,19:09:00,19:20:00,11.0,1149.0,1160.0,Evening Peak,50,21,0,0,50,0.0,Very High
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,34083,19:11:00,19:23:00,12.0,1151.0,1163.0,Evening Peak,48,11,2,2,50,0.18181818181818182,Very High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,99165,19:13:00,19:24:00,11.0,1153.0,1164.0,Evening Peak,27,19,23,19,46,1.0,Very High
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,94474,19:15:00,19:27:00,12.0,1155.0,1167.0,Evening Peak,41,17,9,9,50,0.5294117647058824,Very High
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,94464,19:15:00,19:27:00,12.0,1155.0,1167.0,Evening Peak,33,14,17,14,47,1.0,Very High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,98914,19:16:00,19:27:00,11.0,1156.0,1167.0,Evening Peak,36,13,14,13,49,1.0,Very High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,99173,19:21:00,19:32:00,11.0,1161.0,1172.0,Evening Peak,50,10,0,0,50,0.0,Very High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,99060,19:31:00,19:42:00,11.0,1171.0,1182.0,Evening Peak,45,17,5,5,50,0.29411764705882354,Very High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,98924,19:36:00,19:47:00,11.0,1176.0,1187.0,Evening Peak,34,20,16,16,50,0.8,Very High
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,30259,19:38:00,19:50:00,12.0,1178.0,1190.0,Evening Peak,34,17,16,16,50,0.9411764705882353,Very High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,99115,19:41:00,19:52:00,11.0,1181.0,1192.0,Evening Peak,40,14,10,10,50,0.7142857142857143,Very High
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,34098,19:59:00,20:11:00,12.0,1199.0,1211.0,Evening Peak,32,15,18,15,47,1.0,Very High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,98856,19:59:00,20:10:00,11.0,1199.0,1210.0,Evening Peak,35,16,15,15,50,0.9375,Very High
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,70050,20:02:00,20:14:00,12.0,1202.0,1214.0,Non Peak,24,5,26,5,29,1.0,Medium
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,99070,20:03:00,20:14:00,11.0,1203.0,1214.0,Non Peak,29,11,21,11,40,1.0,High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,98934,20:07:00,20:18:00,11.0,1207.0,1218.0,Non Peak,25,12,25,12,37,1.0,High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,99125,20:11:00,20:22:00,11.0,1211.0,1222.0,Non Peak,2,11,48,11,13,1.0,Low
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,98984,20:16:00,20:27:00,11.0,1216.0,1227.0,Non Peak,22,10,28,10,32,1.0,Medium
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,70070,20:17:00,20:29:00,12.0,1217.0,1229.0,Non Peak,23,7,27,7,30,1.0,Medium
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,98944,20:26:00,20:37:00,11.0,1226.0,1237.0,Non Peak,23,9,27,9,32,1.0,Medium
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,99239,20:36:00,20:47:00,11.0,1236.0,1247.0,Non Peak,33,8,17,8,41,1.0,High
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,30039,20:36:00,20:48:00,12.0,1236.0,1248.0,Non Peak,5,8,45,8,13,1.0,Low
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,99034,20:41:00,20:52:00,11.0,1241.0,1252.0,Non Peak,15,8,35,8,23,1.0,Medium
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,98870,20:41:00,20:52:00,11.0,1241.0,1252.0,Non Peak,25,6,25,6,31,1.0,Medium
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,30282,20:42:00,20:54:00,12.0,1242.0,1254.0,Non Peak,9,11,41,11,20,1.0,Medium
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,98954,20:56:00,21:07:00,11.0,1256.0,1267.0,Non Peak,32,7,18,7,39,1.0,High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,99080,21:01:00,21:12:00,11.0,1261.0,1272.0,Non Peak,23,7,27,7,30,1.0,Medium
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,98964,21:11:00,21:22:00,11.0,1271.0,1282.0,Non Peak,27,7,23,7,34,1.0,Medium
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,58898,21:12:00,21:24:00,12.0,1272.0,1284.0,Non Peak,17,8,33,8,25,1.0,Medium
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,100466,21:12:00,21:24:00,12.0,1272.0,1284.0,Non Peak,29,7,21,7,36,1.0,High
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,71885,21:22:00,21:34:00,12.0,1282.0,1294.0,Non Peak,31,7,19,7,38,1.0,High
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,76128,21:32:00,21:44:00,12.0,1292.0,1304.0,Non Peak,24,3,26,3,27,1.0,Medium
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,30025,21:32:00,21:44:00,12.0,1292.0,1304.0,Non Peak,24,9,26,9,33,1.0,Medium
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,99135,21:36:00,21:47:00,11.0,1296.0,1307.0,Non Peak,22,8,28,8,30,1.0,Medium
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,30137,21:39:00,21:51:00,12.0,1299.0,1311.0,Non Peak,15,10,35,10,25,1.0,Medium
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,103692,21:42:00,21:54:00,12.0,1302.0,1314.0,Non Peak,21,13,29,13,34,1.0,Medium
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,99145,21:56:00,22:07:00,11.0,1316.0,1327.0,Non Peak,19,11,31,11,30,1.0,Medium
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,99250,22:01:00,22:12:00,11.0,1321.0,1332.0,Non Peak,23,15,27,15,38,1.0,High
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,30167,22:04:00,22:16:00,12.0,1324.0,1336.0,Non Peak,30,8,20,8,38,1.0,High
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,62554,22:08:00,22:20:00,12.0,1328.0,1340.0,Non Peak,14,12,36,12,26,1.0,Medium
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,30195,22:12:00,22:24:00,12.0,1332.0,1344.0,Non Peak,21,9,29,9,30,1.0,Medium
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,30209,22:16:00,22:28:00,12.0,1336.0,1348.0,Non Peak,34,9,16,9,43,1.0,High
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,76116,22:22:00,22:34:00,12.0,1342.0,1354.0,Non Peak,16,10,34,10,26,1.0,Medium
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,99155,22:24:00,22:35:00,11.0,1344.0,1355.0,Non Peak,13,6,37,6,19,1.0,Low
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,99175,22:36:00,22:47:00,11.0,1356.0,1367.0,Non Peak,22,9,28,9,31,1.0,Medium
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,30223,22:37:00,22:49:00,12.0,1357.0,1369.0,Non Peak,29,4,21,4,33,1.0,Medium
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,34100,23:07:00,23:19:00,12.0,1387.0,1399.0,Non Peak,22,8,28,8,30,1.0,Medium
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,99062,23:11:00,23:22:00,11.0,1391.0,1402.0,Non Peak,31,6,19,6,37,1.0,High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,99072,23:41:00,23:52:00,11.0,1421.0,1432.0,Non Peak,27,12,23,12,39,1.0,High
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,30041,24:00:00,24:12:00,12.0,1440.0,1452.0,Non Peak,29,10,21,10,39,1.0,High
+24072,91,Thiruvanmiyur TO Kilambakkam,Regular,98872,24:01:00,24:12:00,11.0,1441.0,1452.0,Non Peak,24,7,26,7,31,1.0,Medium
+23919,70V R1,M.G.R.Koyambedu TO Kilambakkam B.T,Regular,30139,24:37:00,24:49:00,12.0,1477.0,1489.0,Non Peak,41,9,9,9,50,1.0,Very High
