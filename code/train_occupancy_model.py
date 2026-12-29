@@ -12,9 +12,7 @@ print("=" * 65)
 print("CROWDWISE - BUS OCCUPANCY PREDICTION MODEL")
 print("=" * 65)
 
-# --------------------------------------------------
 # 1. LOAD DATASET
-# --------------------------------------------------
 
 data_path = "data/processed/synthetic_crowd_data.csv"
 
@@ -23,9 +21,7 @@ df = pd.read_csv(data_path)
 print("\nDataset loaded successfully!")
 print("Total records:", len(df))
 
-# --------------------------------------------------
 # 2. SELECT INPUT FEATURES
-# --------------------------------------------------
 
 features = [
     "route_short_name",
@@ -40,9 +36,7 @@ target = "simulated_occupancy_after"
 X = df[features].copy()
 y = df[target].copy()
 
-# --------------------------------------------------
 # 3. CONVERT CATEGORICAL DATA INTO NUMBERS
-# --------------------------------------------------
 
 X["route_short_name"] = X["route_short_name"].astype(str)
 
@@ -55,9 +49,7 @@ X = pd.get_dummies(
 print("\nInput features after encoding:")
 print(X.columns.tolist())
 
-# --------------------------------------------------
 # 4. SPLIT DATA INTO TRAINING AND TESTING SETS
-# --------------------------------------------------
 
 X_train, X_test, y_train, y_test = train_test_split(
     X,
@@ -69,9 +61,7 @@ X_train, X_test, y_train, y_test = train_test_split(
 print("\nTraining records:", len(X_train))
 print("Testing records:", len(X_test))
 
-# --------------------------------------------------
 # 5. CREATE XGBOOST REGRESSION MODEL
-# --------------------------------------------------
 
 model = XGBRegressor(
     n_estimators=200,
@@ -83,9 +73,7 @@ model = XGBRegressor(
     random_state=42
 )
 
-# --------------------------------------------------
 # 6. TRAIN THE MODEL
-# --------------------------------------------------
 
 print("\nTraining XGBoost model...")
 
@@ -93,18 +81,14 @@ model.fit(X_train, y_train)
 
 print("Model training completed!")
 
-# --------------------------------------------------
 # 7. PREDICT OCCUPANCY
-# --------------------------------------------------
 
 y_pred = model.predict(X_test)
 
 # Keep predictions within the assumed bus capacity
 y_pred = np.clip(y_pred, 0, 50)
 
-# --------------------------------------------------
 # 8. EVALUATE MODEL PERFORMANCE
-# --------------------------------------------------
 
 mae = mean_absolute_error(y_test, y_pred)
 
@@ -122,9 +106,7 @@ print(f"\nMean Absolute Error (MAE): {mae:.3f}")
 print(f"Root Mean Squared Error (RMSE): {rmse:.3f}")
 print(f"R2 Score: {r2:.3f}")
 
-# --------------------------------------------------
 # 9. DISPLAY SAMPLE PREDICTIONS
-# --------------------------------------------------
 
 results = pd.DataFrame({
     "Actual Occupancy": y_test.values,
@@ -139,9 +121,8 @@ results["Absolute Error"] = abs(
 print("\nSample predictions:")
 print(results.head(15).to_string(index=False))
 
-# --------------------------------------------------
 # 10. FEATURE IMPORTANCE
-# --------------------------------------------------
+
 
 importance = pd.DataFrame({
     "Feature": X.columns,
@@ -156,9 +137,7 @@ importance = importance.sort_values(
 print("\nFeature importance:")
 print(importance.to_string(index=False))
 
-# --------------------------------------------------
 # 11. SAVE MODEL AND FEATURE INFORMATION
-# --------------------------------------------------
 
 model_path = "data/processed/occupancy_model.pkl"
 
